@@ -10,8 +10,9 @@ Link: https://www.codewars.com/kata/56a5d994ac971f1ac500003e
 склеиванием k последовательных строк из массива.
 
 Решения пользователя:
+"""
 
-#1. Использование max() с генератором и ''.join
+# 1. Использование max() с генератором и ''.join
 
 def longest_consec(strarr: list, k: int) -> str:
     if k <= 0 or k > len(strarr):
@@ -19,7 +20,7 @@ def longest_consec(strarr: list, k: int) -> str:
     
     return max((''.join(strarr[i:i+k]) for i in range(len(strarr) - k + 1)), key=len)
 
-#2. Два вложенных цикла и max() с key=len
+# 2. Два вложенных цикла и max() с key=len
 
 def longest_consec(strarr, k):
     if k <= 0 or k > len(strarr):
@@ -37,5 +38,6 @@ def longest_consec(strarr, k):
     return longest_str
 
 # Примеры использования
-print(longest_consec(["zone","abigail","theta","form","libe","zas","theta","abigail"], 2))  # "abigailtheta"
-print(longest_consec([], 3))  # ""
+if __name__ == "__main__":
+    print(longest_consec(["zone", "abigail", "theta", "form", "libe", "zas", "theta", "abigail"], 2))  # "abigailtheta"
+    print(longest_consec([], 3))  # ""
