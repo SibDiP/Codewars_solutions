@@ -112,6 +112,7 @@ Main purpose: tracking progress and easy navigation through solved task examples
 | 103 | 2026-07-30 | [7_kyu_Bumps_in_the_Road.py](https://github.com/SibDiP/Codewars_solutions/blob/main/codewars/7_kyu_Bumps_in_the_Road.py) | 1. `str.count()`, ternary conditional, one-liner |
 | 104 | 2026-08-04 | [6_kyu_Cat_and_Mouse_-_Harder_Version.py](https://github.com/SibDiP/Codewars_solutions/blob/main/codewars/6_kyu_Cat_and_Mouse_-_Harder_Version.py) | `str.find()`, `abs()`, `min()`/`max()`, chained comparison |
 | 105 | 2026-08-06 | [8_kyu_simple_calculator.py](https://github.com/SibDiP/Codewars_solutions/blob/main/codewars/8_kyu_simple_calculator.py) | dictionary of lambdas, `isinstance()` type check, `operator` module (alternative), type hints |
+| 106 | 2026-12-02 | [7_kyu_Check_the_exam.py](https://github.com/SibDiP/Codewars_solutions/blob/main/codewars/7_kyu_Check_the_exam.py) | 1. `enumerate()` + indexing the student answers, `max()` clamps the score at 0<br>2. `zip()` walks both lists in parallel, blank answers skipped by `elif` |
 
 
 ## LeetCode
